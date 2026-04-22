@@ -1,2 +1,3 @@
-# agent-platform-test
-Test repo for AWS agent platform end-to-end test
+# Agent Platform Test Repository
+
+Agent Platform Test Repository — used for end-to-end testing of the CloudNation AWS agent orchestration platform.
